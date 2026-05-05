@@ -1,6 +1,6 @@
 # Machine-Learning-Course-Project
 
-This project was part of the machine learnig course I took. 
+This project was part of the machine learnig course I took. One of my first programming projects in general.
 
 # Forecast of Household Energy Consumption and PV-Production
 
@@ -13,7 +13,7 @@ The energy transition requires precise management of supply and demand. This pro
 - **PV Generation Forecast:** Predicting solar power production.  
 - **Analysis:** Identifying the most important influence factors (features) for the models.  
 ### Data Source
-The data is sourced from the Open Power System Data (OPSD) platform.  
+The data is sourced from the Open Power System Data (OPSD) platform. (https://open-power-system-data.org/)
 - **Source:** Household Data (2020-04-15).  
 - **Scope:** Time series from 2014 to 2019 for a specific household ("House 4").
 - **Features:** Grid import, grid export, and cumulative PV generation.  
@@ -31,6 +31,7 @@ The project was implemented in Python using the following libraries:
 - **Feature Engineering:** Extracting time features from timestamps (hour, day of week, month, day of year).  
 - **Modeling:** Training XGBoost regressors for both consumption and PV production.
 - **Evaluation:** Comparing predictions with actual values using statistical error measures. 
+- 
 ### Key Insights
 - **Consumption Model:** Energy consumption is highly irregular. Predictive accuracy could be improved by adding features like outdoor temperature (for heat pumps) or behavior patterns (EV charging cycles).  
 - **PV Model:** Solar production correlates extremely strongly with Global Tilt Irradiance (GTI). This forecast is significantly more stable than the consumption forecast.  
